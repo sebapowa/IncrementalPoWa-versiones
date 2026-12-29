@@ -1,8 +1,36 @@
+<div align="center">
+
 # IncrementalPoWa
 
-Roguelike incremental con un comando de acción bien ochentoso: defendé la base en una grilla de 5 filas,
-sala por sala, con tus reclutas, muros, armas y fusiones. Para Windows, gratis y sin instalar nada más.
+**Roguelike incremental con un comando de acción bien ochentoso.**<br>
+Defendé la base en una grilla de 5 filas, sala por sala, con tus reclutas, muros, armas y fusiones.
+
+### [⬇️ Bajar el juego para Windows](https://github.com/sebapowa/IncrementalPoWa-versiones/releases/latest/download/IncrementalPoWa.exe)
+
+Gratis · un solo archivo · se instala y se actualiza solo
+
+<img src="capturas/enemigos.jpg" alt="Tus reclutas detrás de los muros, contra un helicóptero, un tanque y soldados" width="100%">
+
+</div>
+
 **Está en desarrollo:** contame qué te gustó, qué te aburrió y qué se rompió.
+
+## Cómo se juega
+
+<table>
+<tr>
+<td width="50%"><img src="capturas/prep_llena.jpg" alt="La preparación, con los reclutas y muros en la grilla y los enemigos que vienen"><br><b>Preparación:</b> ubicá reclutas y muros, y mirá qué se te viene.</td>
+<td width="50%"><img src="capturas/botin_lleno.jpg" alt="Cinco cartas de botín para elegir al limpiar una sala"><br><b>Botín:</b> al limpiar la sala, elegís qué te llevás.</td>
+</tr>
+<tr>
+<td width="50%"><img src="capturas/jefes_zona.jpg" alt="Un avión de carga y un comandante con escudo entre los enemigos"><br><b>Jefes:</b> avión de carga, comandante y cazador, entre otros.</td>
+<td width="50%"><img src="capturas/zona_jungla.jpg" alt="Combate en la jungla, junto a un alambrado"><br><b>Jungla</b></td>
+</tr>
+<tr>
+<td width="50%"><img src="capturas/zona_bunker.jpg" alt="Combate adentro de un búnker"><br><b>Búnker</b></td>
+<td width="50%"><img src="capturas/zona_hangar.jpg" alt="Combate en un hangar con un avión de fondo"><br><b>Hangar</b></td>
+</tr>
+</table>
 
 ## Cómo se instala
 
