@@ -47,7 +47,7 @@ Apretalo, esperá que baje y el juego se vuelve a abrir solo. Tus partidas no se
 ## Controles
 
 - **Mouse:** en la preparación, arrastrá (o clic y clic) reclutas y muros a cualquier casillero.
-- **Q** granada, **W** furia, **E** velocidad, **Esc** pausa y estadísticas, **F11** pantalla completa.
+- **Q** granada, **W** furia, **R** habilidad del líder, **E** velocidad, **Esc** pausa y estadísticas, **F11** pantalla completa.
 
 ## Si algo falla
 
